@@ -1,4 +1,4 @@
-Welcome to the ICP-2 wiki!
+![](https://github.com/karishma78/ICP-2/blob/master/icp%202/documentation/WhatsApp%20Image%202020-02-05%20at%205.51.24%20PM.jpeg)Welcome to the ICP-2 wiki!
 This wiki is about the task of heartbeat monitoring with pulse sensor and arduino and we upload the results to the thingspeak and we will monitor these on thingspeak base,.
 
 the components required for this task:
