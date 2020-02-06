@@ -18,4 +18,4 @@ first we will connect LCD with arduino and we will check the display of the LCD,
 the next step is setting up thingspeak, we can create a account in Thingspeak and you can fill the required details over there and it will generate a key to you,we have to connect our code to thingspeak with this key,we can set the graph type and can view how the pulses change in the thingspeak,we can also a set up a app called thingview with thingspeak key, we can also view the data in this app through our mobile device, this is the main set up of the entire task.
 
 now, for emergency purposes in real time situations, we can add leds at particular BPM,so in this task we gave the connections as,if BPM decreases below 100,it should light blue and if BPM raises above 170,red led should on,this is how its done and to ON and OFF and RESET the lCD we can add three push buttons to each of the function, this is the entire heartbeat monitoring task.
-
+![](https://github.com/karishma78/ICP-2/blob/master/icp%202/documentation/WhatsApp%20Image%202020-02-05%20at%205.51.26%20PM.jpeg)
