@@ -19,3 +19,4 @@ the next step is setting up thingspeak, we can create a account in Thingspeak an
 
 now, for emergency purposes in real time situations, we can add leds at particular BPM,so in this task we gave the connections as,if BPM decreases below 100,it should light blue and if BPM raises above 170,red led should on,this is how its done and to ON and OFF and RESET the lCD we can add three push buttons to each of the function, this is the entire heartbeat monitoring task.
 ![](https://github.com/karishma78/ICP-2/blob/master/icp%202/documentation/WhatsApp%20Image%202020-02-05%20at%205.51.26%20PM.jpeg)
+![](https://github.com/karishma78/ICP-2/blob/master/icp%202/documentation/WhatsApp%20Image%202020-02-05%20at%205.51.25%20PM.jpeg)
